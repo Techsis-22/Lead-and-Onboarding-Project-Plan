@@ -1,0 +1,33 @@
+Work item ID,Work type,Summary,Parent,Start date,Due date,Description,Labels
+1,Epic,1. Discover,,2027-01-04,2027-01-18,Phase 1 of the plan.,practice
+2,Task,1.1 Send the client the 14 questions,1,2027-01-04,2027-01-04,Owner: Project lead. Planned length: 1 working days. On the critical path: a delay moves the finish.,practice
+3,Task,1.2 Client answers the questions,1,2027-01-05,2027-01-11,Owner: Client owner. Starts after: 1.1. Planned length: 5 working days. On the critical path: a delay moves the finish.,practice
+4,Task,1.3 Map how leads and onboarding work today,1,2027-01-12,2027-01-14,Owner: Project lead. Starts after: 1.2. Planned length: 3 working days. On the critical path: a delay moves the finish.,practice
+5,Task,"1.4 Agree scope, targets, tools and budget",1,2027-01-15,2027-01-18,Owner: Client owner. Starts after: 1.3. Planned length: 2 working days. On the critical path: a delay moves the finish.,practice
+6,Task,M1 Scope signed off,1,2027-01-18,2027-01-18,Owner: Client owner. Starts after: 1.4. Milestone. On the critical path: a delay moves the finish.,milestone
+7,Epic,2. Design,,2027-01-19,2027-01-22,Phase 2 of the plan.,practice
+8,Task,"2.1 Agree what makes a lead strong, medium or weak",7,2027-01-19,2027-01-21,Owner: Client sales lead. Starts after: M1. Planned length: 3 working days. Spare time: 1 days.,practice
+9,Task,2.2 Write onboarding steps and messages,7,2027-01-19,2027-01-22,Owner: Client customer lead. Starts after: M1. Planned length: 4 working days. On the critical path: a delay moves the finish.,practice
+10,Task,2.3 Check privacy and consent rules,7,2027-01-19,2027-01-20,Owner: Project lead. Starts after: M1. Planned length: 2 working days. Spare time: 2 days.,practice
+11,Task,2.4 Set up accounts and access,7,2027-01-19,2027-01-20,Owner: Client owner. Starts after: M1. Planned length: 2 working days. Spare time: 2 days.,practice
+12,Task,M2 Design approved,7,2027-01-22,2027-01-22,"Owner: Client owner. Starts after: 2.1, 2.2, 2.3. Milestone. On the critical path: a delay moves the finish.",milestone
+13,Epic,3. Build,,2027-01-25,2027-02-17,Phase 3 of the plan.,practice
+14,Task,3.1 Connect the lead form to the customer list,13,2027-01-25,2027-01-28,"Owner: Project lead. Starts after: M2, 2.4. Planned length: 4 working days. On the critical path: a delay moves the finish.",practice
+15,Task,3.2 Add AI scoring that gives its reason,13,2027-01-29,2027-02-03,Owner: Project lead. Starts after: 3.1. Planned length: 4 working days. On the critical path: a delay moves the finish.,practice
+16,Task,"3.3 Connect email, with a person approving replies",13,2027-02-04,2027-02-08,Owner: Project lead. Starts after: 3.2. Planned length: 3 working days. On the critical path: a delay moves the finish.,practice
+17,Task,3.4 Build onboarding checks and help messages,13,2027-02-09,2027-02-15,Owner: Project lead. Starts after: 3.3. Planned length: 5 working days. On the critical path: a delay moves the finish.,practice
+18,Task,3.5 Send failure alerts to team chat,13,2027-02-16,2027-02-17,Owner: Project lead. Starts after: 3.4. Planned length: 2 working days. On the critical path: a delay moves the finish.,practice
+19,Task,M3 Build complete,13,2027-02-17,2027-02-17,Owner: Project lead. Starts after: 3.5. Milestone. On the critical path: a delay moves the finish.,milestone
+20,Epic,4. Test,,2027-02-18,2027-03-03,Phase 4 of the plan.,practice
+21,Task,4.1 Test every route with made-up people,20,2027-02-18,2027-02-23,Owner: Project lead. Starts after: M3. Planned length: 4 working days. On the critical path: a delay moves the finish.,practice
+22,Task,4.2 Compare AI scores with the sales team's scores,20,2027-02-18,2027-02-22,Owner: Client sales lead. Starts after: M3. Planned length: 3 working days. Spare time: 1 days.,practice
+23,Task,4.3 Fix what testing finds,20,2027-02-24,2027-02-26,"Owner: Project lead. Starts after: 4.1, 4.2. Planned length: 3 working days. On the critical path: a delay moves the finish.",practice
+24,Task,4.4 Client acceptance test,20,2027-03-01,2027-03-03,Owner: Client owner. Starts after: 4.3. Planned length: 3 working days. On the critical path: a delay moves the finish.,practice
+25,Task,M4 Approved to go live,20,2027-03-03,2027-03-03,Owner: Client owner. Starts after: 4.4. Milestone. On the critical path: a delay moves the finish.,milestone
+26,Epic,5. Launch,,2027-03-04,2027-04-05,Phase 5 of the plan.,practice
+27,Task,5.1 Train the sales and customer teams,26,2027-03-04,2027-03-04,Owner: Project lead. Starts after: M4. Planned length: 1 working days. On the critical path: a delay moves the finish.,practice
+28,Task,5.2 Run with a small group of real leads,26,2027-03-05,2027-03-15,Owner: Client sales lead. Starts after: 5.1. Planned length: 5 working days. On the critical path: a delay moves the finish.,practice
+29,Task,5.3 Open to all leads and customers,26,2027-03-16,2027-03-16,Owner: Project lead. Starts after: 5.2. Planned length: 1 working days. On the critical path: a delay moves the finish.,practice
+30,Task,5.4 Measure results against the targets,26,2027-03-17,2027-04-01,Owner: Project lead. Starts after: 5.3. Planned length: 10 working days. On the critical path: a delay moves the finish.,practice
+31,Task,5.5 Hand over and record lessons learned,26,2027-04-02,2027-04-05,Owner: Project lead. Starts after: 5.4. Planned length: 2 working days. On the critical path: a delay moves the finish.,practice
+32,Task,M5 Project closed,26,2027-04-05,2027-04-05,Owner: Client owner. Starts after: 5.5. Milestone. On the critical path: a delay moves the finish.,milestone

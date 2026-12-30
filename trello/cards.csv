@@ -1,0 +1,14 @@
+Card,Label,Start,Due,Description
+1.2 Client answers the questions,Discover,2027-01-05,2027-01-11,Owner: Client owner. Starts after: 1.1. Planned length: 5 working days. On the critical path: a delay moves the finish.
+"1.4 Agree scope, targets, tools and budget",Discover,2027-01-15,2027-01-18,Owner: Client owner. Starts after: 1.3. Planned length: 2 working days. On the critical path: a delay moves the finish.
+M1 Scope signed off,Milestone,2027-01-18,2027-01-18,Owner: Client owner. Starts after: 1.4. Milestone. On the critical path: a delay moves the finish.
+"2.1 Agree what makes a lead strong, medium or weak",Design,2027-01-19,2027-01-21,Owner: Client sales lead. Starts after: M1. Planned length: 3 working days. Spare time: 1 days.
+2.2 Write onboarding steps and messages,Design,2027-01-19,2027-01-22,Owner: Client customer lead. Starts after: M1. Planned length: 4 working days. On the critical path: a delay moves the finish.
+2.4 Set up accounts and access,Design,2027-01-19,2027-01-20,Owner: Client owner. Starts after: M1. Planned length: 2 working days. Spare time: 2 days.
+M2 Design approved,Milestone,2027-01-22,2027-01-22,"Owner: Client owner. Starts after: 2.1, 2.2, 2.3. Milestone. On the critical path: a delay moves the finish."
+M3 Build complete,Milestone,2027-02-17,2027-02-17,Owner: Project lead. Starts after: 3.5. Milestone. On the critical path: a delay moves the finish.
+4.2 Compare AI scores with the sales team's scores,Test,2027-02-18,2027-02-22,Owner: Client sales lead. Starts after: M3. Planned length: 3 working days. Spare time: 1 days.
+4.4 Client acceptance test,Test,2027-03-01,2027-03-03,Owner: Client owner. Starts after: 4.3. Planned length: 3 working days. On the critical path: a delay moves the finish.
+M4 Approved to go live,Milestone,2027-03-03,2027-03-03,Owner: Client owner. Starts after: 4.4. Milestone. On the critical path: a delay moves the finish.
+5.2 Run with a small group of real leads,Launch,2027-03-05,2027-03-15,Owner: Client sales lead. Starts after: 5.1. Planned length: 5 working days. On the critical path: a delay moves the finish.
+M5 Project closed,Milestone,2027-04-05,2027-04-05,Owner: Client owner. Starts after: 5.5. Milestone. On the critical path: a delay moves the finish.

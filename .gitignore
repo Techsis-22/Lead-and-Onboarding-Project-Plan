@@ -1,0 +1,7 @@
+# Private working notes, and helper files that are not part of the plan
+BRIEF.md
+PROGRESS.md
+trello/make_board.py
+trello/paste-cards.txt
+__pycache__/
+~$*
